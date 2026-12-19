@@ -16215,6 +16215,7 @@
 <label key="1879525991" value="Intendant"/>
 <label key="1879525998" value="Intendant"/>
 <label key="1879526013" value="Intendant"/>
+<label key="1879526255" value="Grimbal"/>
 <label key="1879526286" value="Lion"/>
 <label key="1879526287" value="Lionceau"/>
 <label key="1879526288" value="Lionceau"/>
@@ -16485,6 +16486,7 @@
 <label key="1879530479" value="Harthalín"/>
 <label key="1879530480" value="Guerrière des Glannothrim"/>
 <label key="1879530481" value="Glorfindel"/>
+<label key="1879530689" value="Marina"/>
 <label key="1879530723" value="Primes"/>
 <label key="1879530757" value="Méthode de préparation"/>
 <label key="1879530764" value="Snitha Coupeterre"/>
@@ -16693,6 +16695,10 @@
 <label key="1879532746" value="Créatrice de cadeau"/>
 <label key="1879532747" value="Créateur de cadeau"/>
 <label key="1879532748" value="Créateur de cadeau"/>
+<label key="1879532783" value="Brutha la Rebelle"/>
+<label key="1879532784" value="Haldo Banqueruée"/>
+<label key="1879532785" value="Emmathron"/>
+<label key="1879532786" value="Golwen"/>
 <label key="1879532792" value="Haldo Banqueruée"/>
 <label key="1879532793" value="Golwen"/>
 <label key="1879532794" value="Emmathron"/>
@@ -20924,6 +20930,7 @@
 <label key="key:621123249:229802005" value="Duelliste"/>
 <label key="key:621123253:229802005" value="Provocateur de chansons"/>
 <label key="key:621123261:229802005" value="Randonneur"/>
+<label key="key:621123461:229802005" value="Apprenti mineur"/>
 <label key="key:621123699:229802005" value="Rôdeur de la Compagnie grise"/>
 <label key="key:621123864:229802005" value="Négociant en mithril"/>
 <label key="key:621123872:229802005" value="Négociante d'apparences"/>
@@ -20959,6 +20966,7 @@
 <label key="key:621127136:229802005" value="Héraut de Gil-galad"/>
 <label key="key:621127139:229802005" value="Roi du Gondor"/>
 <label key="key:621127140:229802005" value="Haut-Roi"/>
+<label key="key:621127339:229802005" value="Apprenti marin"/>
 <label key="key:621127506:229802005" value="Capitaine"/>
 <label key="key:621127521:229802005" value="Capitaine"/>
 <label key="key:621127816:229802005" value="Jadugoi"/>

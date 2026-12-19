@@ -16215,6 +16215,7 @@
 <label key="1879525991" value="Quartermaster"/>
 <label key="1879525998" value="Quartermaster"/>
 <label key="1879526013" value="Quartermaster"/>
+<label key="1879526255" value="Grimbal"/>
 <label key="1879526286" value="Lion"/>
 <label key="1879526287" value="Lion Cub"/>
 <label key="1879526288" value="Lion Cub"/>
@@ -16485,6 +16486,7 @@
 <label key="1879530479" value="Harthalín"/>
 <label key="1879530480" value="Glánnothrim Warrior"/>
 <label key="1879530481" value="Glorfindel"/>
+<label key="1879530689" value="Marina"/>
 <label key="1879530723" value="Bounties"/>
 <label key="1879530757" value="Recipe"/>
 <label key="1879530764" value="Snítha Grit-hew"/>
@@ -16693,6 +16695,10 @@
 <label key="1879532746" value="Gift Maker"/>
 <label key="1879532747" value="Gift Maker"/>
 <label key="1879532748" value="Gift Maker"/>
+<label key="1879532783" value="Brútha the Wayward"/>
+<label key="1879532784" value="Haldo Rushbank"/>
+<label key="1879532785" value="Emmathron"/>
+<label key="1879532786" value="Golwen"/>
 <label key="1879532792" value="Haldo Rushbank"/>
 <label key="1879532793" value="Golwen"/>
 <label key="1879532794" value="Emmathron"/>
@@ -20924,6 +20930,7 @@
 <label key="key:621123249:229802005" value="Duellist"/>
 <label key="key:621123253:229802005" value="Shanty-caller"/>
 <label key="key:621123261:229802005" value="Rover"/>
+<label key="key:621123461:229802005" value="Apprentice Miner"/>
 <label key="key:621123699:229802005" value="Ranger of the Grey Company"/>
 <label key="key:621123864:229802005" value="Mithril Vendor"/>
 <label key="key:621123872:229802005" value="Appearance Trader"/>
@@ -20959,6 +20966,7 @@
 <label key="key:621127136:229802005" value="Herald of Gil-galad"/>
 <label key="key:621127139:229802005" value="King of Gondor"/>
 <label key="key:621127140:229802005" value="High King"/>
+<label key="key:621127339:229802005" value="Apprentice Sailor"/>
 <label key="key:621127506:229802005" value="Captain"/>
 <label key="key:621127521:229802005" value="Captain"/>
 <label key="key:621127816:229802005" value="Jadugoi"/>
