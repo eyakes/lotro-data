@@ -599743,11 +599743,11 @@
 </rewards>
 </quest>
 <quest id="1879530979" name="Emmathron, Chapter 1" rawName="key:621127609:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879534174" description="key:621127609:51875090">
-<bestower text="key:621127609:228284035"/>
+<bestower npcId="1879532785" npcName="Emmathron" text="key:621127609:228284035"/>
 <objectives>
 <objective index="1" text="key:621127609:216727828">
-<dialog text="key:621127609:228284037"/>
-<npcTalk progressOverride="key:621127609:225071142" showBillboardText="false"/>
+<dialog npcId="1879532785" npcName="Emmathron" text="key:621127609:228284037"/>
+<npcTalk progressOverride="key:621127609:225071142" showBillboardText="false" npcId="1879532785" npcName="Emmathron"/>
 </objective>
 </objectives>
 <rewards>
@@ -599976,10 +599976,10 @@
 <rewards/>
 </quest>
 <quest id="1879530992" name="Emmathron, Chapter 2" rawName="key:621127719:228870261" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127719:24695155">
-<bestower text="key:621127719:228284034"/>
+<bestower npcId="1879532785" npcName="Emmathron" text="key:621127719:228284034"/>
 <objectives>
 <objective index="1" text="key:621127719:216727827">
-<dialog text="key:621127719:228284039"/>
+<dialog npcId="1879532785" npcName="Emmathron" text="key:621127719:228284039"/>
 <questComplete progressOverride="key:621127719:225071142" showBillboardText="false" achievableId="1879531104"/>
 </objective>
 <objective index="2" text="key:621127719:216727832">
@@ -599999,10 +599999,10 @@
 </rewards>
 </quest>
 <quest id="1879530993" name="Emmathron, Chapter 10" rawName="key:621127727:228870261" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127727:51875089">
-<bestower text="key:621127727:228284034"/>
+<bestower npcId="1879532785" npcName="Emmathron" text="key:621127727:228284034"/>
 <objectives>
 <objective index="1" text="key:621127727:216727827">
-<dialog text="key:621127727:228284039"/>
+<dialog npcId="1879532785" npcName="Emmathron" text="key:621127727:228284039"/>
 <questComplete progressOverride="key:621127727:225071142" showBillboardText="false" achievableId="1879531117"/>
 </objective>
 <objective index="2" text="key:621127727:216727832">
@@ -600024,10 +600024,10 @@
 </rewards>
 </quest>
 <quest id="1879530994" name="Emmathron, Chapter 3" rawName="key:621127722:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127722:51875090">
-<bestower text="key:621127722:228284035"/>
+<bestower npcId="1879532785" npcName="Emmathron" text="key:621127722:228284035"/>
 <objectives>
 <objective index="1" text="key:621127722:216727828">
-<dialog text="key:621127722:228284039"/>
+<dialog npcId="1879532785" npcName="Emmathron" text="key:621127722:228284039"/>
 <questComplete progressOverride="key:621127722:225071144" showBillboardText="false" achievableId="1879531107"/>
 </objective>
 <objective index="2" text="key:621127722:216727833">
@@ -600047,10 +600047,10 @@
 </rewards>
 </quest>
 <quest id="1879530995" name="Emmathron, Chapter 4" rawName="key:621127726:228870261" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127726:51875089">
-<bestower text="key:621127726:228284034"/>
+<bestower npcId="1879532785" npcName="Emmathron" text="key:621127726:228284034"/>
 <objectives>
 <objective index="1" text="key:621127726:216727827">
-<dialog text="key:621127726:228284039"/>
+<dialog npcId="1879532785" npcName="Emmathron" text="key:621127726:228284039"/>
 <questComplete progressOverride="key:621127726:225071142" showBillboardText="false" achievableId="1879531106"/>
 </objective>
 <objective index="2" text="key:621127726:216727832">
@@ -600070,10 +600070,10 @@
 </rewards>
 </quest>
 <quest id="1879530996" name="Emmathron, Chapter 5" rawName="key:621127731:228870261" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127731:24695153">
-<bestower text="key:621127731:228284034"/>
+<bestower npcId="1879532785" npcName="Emmathron" text="key:621127731:228284034"/>
 <objectives>
 <objective index="1" text="key:621127731:216727827">
-<dialog text="key:621127731:228284039"/>
+<dialog npcId="1879532785" npcName="Emmathron" text="key:621127731:228284039"/>
 <questComplete progressOverride="key:621127731:225071142" achievableId="1879531108"/>
 </objective>
 <objective index="2" text="key:621127731:216727832">
@@ -600093,10 +600093,10 @@
 </rewards>
 </quest>
 <quest id="1879530997" name="Emmathron, Chapter 6" rawName="key:621127721:228870261" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127721:24695154">
-<bestower text="key:621127721:228284034"/>
+<bestower npcId="1879532785" npcName="Emmathron" text="key:621127721:228284034"/>
 <objectives>
 <objective index="1" text="key:621127721:216727827">
-<dialog text="key:621127721:228284039"/>
+<dialog npcId="1879532785" npcName="Emmathron" text="key:621127721:228284039"/>
 <questComplete progressOverride="key:621127721:225071142" showBillboardText="false" achievableId="1879531126"/>
 </objective>
 <objective index="2" text="key:621127721:216727832">
@@ -600116,10 +600116,10 @@
 </rewards>
 </quest>
 <quest id="1879530998" name="Emmathron, Chapter 7" rawName="key:621127725:228870261" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127725:51875089">
-<bestower text="key:621127725:228284034"/>
+<bestower npcId="1879532785" npcName="Emmathron" text="key:621127725:228284034"/>
 <objectives>
 <objective index="1" text="key:621127725:216727827">
-<dialog text="key:621127725:228284039"/>
+<dialog npcId="1879532785" npcName="Emmathron" text="key:621127725:228284039"/>
 <questComplete progressOverride="key:621127725:225071142" showBillboardText="false" achievableId="1879531124"/>
 </objective>
 <objective index="2" text="key:621127725:216727832">
@@ -600139,10 +600139,10 @@
 </rewards>
 </quest>
 <quest id="1879530999" name="Emmathron, Chapter 8" rawName="key:621127729:228870261" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127729:24695153">
-<bestower text="key:621127729:228284034"/>
+<bestower npcId="1879532785" npcName="Emmathron" text="key:621127729:228284034"/>
 <objectives>
 <objective index="1" text="key:621127729:216727827">
-<dialog text="key:621127729:228284039"/>
+<dialog npcId="1879532785" npcName="Emmathron" text="key:621127729:228284039"/>
 <questComplete progressOverride="key:621127729:225071142" showBillboardText="false" achievableId="1879531123"/>
 </objective>
 <objective index="2" text="key:621127729:216727832">
@@ -600162,10 +600162,10 @@
 </rewards>
 </quest>
 <quest id="1879531000" name="Emmathron, Chapter 9" rawName="key:621127723:228870261" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127723:51875089">
-<bestower text="key:621127723:228284034"/>
+<bestower npcId="1879532785" npcName="Emmathron" text="key:621127723:228284034"/>
 <objectives>
 <objective index="1" text="key:621127723:216727827">
-<dialog text="key:621127723:228284039"/>
+<dialog npcId="1879532785" npcName="Emmathron" text="key:621127723:228284039"/>
 <questComplete progressOverride="key:621127723:225071142" showBillboardText="false" achievableId="1879531121"/>
 </objective>
 <objective index="2" text="key:621127723:216727832">
@@ -601663,11 +601663,11 @@
 <rewards/>
 </quest>
 <quest id="1879531114" name="Brútha the Wayward, Chapter 1" rawName="key:621127755:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879534175" description="key:621127755:51875090">
-<bestower text="key:621127755:228284035"/>
+<bestower npcId="1879532783" npcName="Brútha the Wayward" text="key:621127755:228284035"/>
 <objectives>
 <objective index="1" text="key:621127755:216727828">
-<dialog text="key:621127755:228284037"/>
-<npcTalk progressOverride="key:621127755:225071142" showBillboardText="false"/>
+<dialog npcId="1879532783" npcName="Brútha the Wayward" text="key:621127755:228284037"/>
+<npcTalk progressOverride="key:621127755:225071142" showBillboardText="false" npcId="1879532783" npcName="Brútha the Wayward"/>
 </objective>
 </objectives>
 <rewards>
@@ -601678,10 +601678,10 @@
 </rewards>
 </quest>
 <quest id="1879531115" name="Brútha the Wayward, Chapter 8" rawName="key:621127747:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127747:24695158">
-<bestower text="key:621127747:228284035"/>
+<bestower npcId="1879532783" npcName="Brútha the Wayward" text="key:621127747:228284035"/>
 <objectives>
 <objective index="1" text="key:621127747:216727828">
-<dialog text="key:621127747:228284040"/>
+<dialog npcId="1879532783" npcName="Brútha the Wayward" text="key:621127747:228284040"/>
 <questComplete progressOverride="key:621127747:225071143" showBillboardText="false" achievableId="1879531111"/>
 </objective>
 <objective index="2" text="key:621127747:216727833">
@@ -601701,10 +601701,10 @@
 </rewards>
 </quest>
 <quest id="1879531116" name="Brútha the Wayward, Chapter 10" rawName="key:621127735:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127735:51875090">
-<bestower text="key:621127735:228284035"/>
+<bestower npcId="1879532783" npcName="Brútha the Wayward" text="key:621127735:228284035"/>
 <objectives>
 <objective index="1" text="key:621127735:216727828">
-<dialog text="key:621127735:228284041"/>
+<dialog npcId="1879532783" npcName="Brútha the Wayward" text="key:621127735:228284041"/>
 <questComplete progressOverride="key:621127735:225071143" showBillboardText="false" achievableId="1879531110"/>
 </objective>
 <objective index="2" text="key:621127735:216727832">
@@ -601776,10 +601776,10 @@
 <rewards/>
 </quest>
 <quest id="1879531118" name="Brútha the Wayward, Chapter 9" rawName="key:621127754:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127754:51875090">
-<bestower text="key:621127754:228284035"/>
+<bestower npcId="1879532783" npcName="Brútha the Wayward" text="key:621127754:228284035"/>
 <objectives>
 <objective index="1" text="key:621127754:216727828">
-<dialog text="key:621127754:228284040"/>
+<dialog npcId="1879532783" npcName="Brútha the Wayward" text="key:621127754:228284040"/>
 <questComplete progressOverride="key:621127754:225071143" showBillboardText="false" achievableId="1879531113"/>
 </objective>
 <objective index="2" text="key:621127754:216727833">
@@ -601799,10 +601799,10 @@
 </rewards>
 </quest>
 <quest id="1879531119" name="Brútha the Wayward, Chapter 4" rawName="key:621127732:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127732:51875090">
-<bestower text="key:621127732:228284035"/>
+<bestower npcId="1879532783" npcName="Brútha the Wayward" text="key:621127732:228284035"/>
 <objectives>
 <objective index="1" text="key:621127732:216727828">
-<dialog text="key:621127732:228284040"/>
+<dialog npcId="1879532783" npcName="Brútha the Wayward" text="key:621127732:228284040"/>
 <questComplete progressOverride="key:621127732:225071143" showBillboardText="false" achievableId="1879531120"/>
 </objective>
 <objective index="2" text="key:621127732:216727833">
@@ -601949,10 +601949,10 @@
 <rewards/>
 </quest>
 <quest id="1879531122" name="Brútha the Wayward, Chapter 6" rawName="key:621127742:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127742:51875090">
-<bestower text="key:621127742:228284035"/>
+<bestower npcId="1879532783" npcName="Brútha the Wayward" text="key:621127742:228284035"/>
 <objectives>
 <objective index="1" text="key:621127742:216727828">
-<dialog text="key:621127742:228284040"/>
+<dialog npcId="1879532783" npcName="Brútha the Wayward" text="key:621127742:228284040"/>
 <questComplete progressOverride="key:621127742:225071143" showBillboardText="false" achievableId="1879531132"/>
 </objective>
 <objective index="2" text="key:621127742:216727833">
@@ -602140,10 +602140,10 @@
 <rewards/>
 </quest>
 <quest id="1879531125" name="Brútha the Wayward, Chapter 5" rawName="key:621127745:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127745:51875090">
-<bestower text="key:621127745:228284035"/>
+<bestower npcId="1879532783" npcName="Brútha the Wayward" text="key:621127745:228284035"/>
 <objectives>
 <objective index="1" text="key:621127745:216727828">
-<dialog text="key:621127745:162883730"/>
+<dialog npcId="1879532783" npcName="Brútha the Wayward" text="key:621127745:162883730"/>
 <questComplete progressOverride="key:621127745:225071143" showBillboardText="false" achievableId="1879531109"/>
 </objective>
 <objective index="2" text="key:621127745:216727833">
@@ -602245,10 +602245,10 @@
 <rewards/>
 </quest>
 <quest id="1879531127" name="Brútha the Wayward, Chapter 7" rawName="key:621127748:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127748:51875090">
-<bestower text="key:621127748:228284035"/>
+<bestower npcId="1879532783" npcName="Brútha the Wayward" text="key:621127748:228284035"/>
 <objectives>
 <objective index="1" text="key:621127748:216727828">
-<dialog text="key:621127748:228284040"/>
+<dialog npcId="1879532783" npcName="Brútha the Wayward" text="key:621127748:228284040"/>
 <questComplete progressOverride="key:621127748:225071143" showBillboardText="false" achievableId="1879531112"/>
 </objective>
 <objective index="2" text="key:621127748:216727833">
@@ -602325,10 +602325,10 @@
 <rewards/>
 </quest>
 <quest id="1879531129" name="Brútha the Wayward, Chapter 2" rawName="key:621127753:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127753:51875090">
-<bestower text="key:621127753:228284035"/>
+<bestower npcId="1879532783" npcName="Brútha the Wayward" text="key:621127753:228284035"/>
 <objectives>
 <objective index="1" text="key:621127753:246419843">
-<dialog text="key:621127753:228284040"/>
+<dialog npcId="1879532783" npcName="Brútha the Wayward" text="key:621127753:228284040"/>
 <questComplete progressOverride="key:621127753:225071143" showBillboardText="false" achievableId="1879531128"/>
 </objective>
 <objective index="2" text="key:621127753:216727833">
@@ -602406,10 +602406,10 @@
 <rewards/>
 </quest>
 <quest id="1879531131" name="Brútha the Wayward, Chapter 3" rawName="key:621127740:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127740:51875090">
-<bestower text="key:621127740:228284035"/>
+<bestower npcId="1879532783" npcName="Brútha the Wayward" text="key:621127740:228284035"/>
 <objectives>
 <objective index="1" text="key:621127740:216727828">
-<dialog text="key:621127740:228284040"/>
+<dialog npcId="1879532783" npcName="Brútha the Wayward" text="key:621127740:228284040"/>
 <questComplete progressOverride="key:621127740:225071143" showBillboardText="false" achievableId="1879531130"/>
 </objective>
 <objective index="2" text="key:621127740:216727833">
@@ -602605,10 +602605,10 @@
 <rewards/>
 </quest>
 <quest id="1879531135" name="Haldo Rushbank, Chapter 5" rawName="key:621127790:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127790:24695154">
-<bestower text="key:621127790:228284035"/>
+<bestower npcId="1879532784" npcName="Haldo Rushbank" text="key:621127790:228284035"/>
 <objectives>
 <objective index="1" text="key:621127790:216727828">
-<dialog text="key:621127790:228284040"/>
+<dialog npcId="1879532784" npcName="Haldo Rushbank" text="key:621127790:228284040"/>
 <questComplete progressOverride="key:621127790:225071143" showBillboardText="false" achievableId="1879531161"/>
 </objective>
 <objective index="2" text="key:621127790:216727833">
@@ -602628,10 +602628,10 @@
 </rewards>
 </quest>
 <quest id="1879531136" name="Golwen, Chapter 5" rawName="key:621127759:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127759:51875090">
-<bestower text="key:621127759:228284035"/>
+<bestower npcId="1879532786" npcName="Golwen" text="key:621127759:228284035"/>
 <objectives>
 <objective index="1" text="key:621127759:216727828">
-<dialog text="key:621127759:162883729"/>
+<dialog npcId="1879532786" npcName="Golwen" text="key:621127759:162883729"/>
 <questComplete progressOverride="key:621127759:225071143" showBillboardText="false" achievableId="1879531149"/>
 </objective>
 <objective index="2" text="key:621127759:216727832">
@@ -602709,10 +602709,10 @@
 <rewards/>
 </quest>
 <quest id="1879531138" name="Golwen, Chapter 4" rawName="key:621127777:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127777:24695156">
-<bestower text="key:621127777:228284035"/>
+<bestower npcId="1879532786" npcName="Golwen" text="key:621127777:228284035"/>
 <objectives>
 <objective index="1" text="key:621127777:216727828">
-<dialog text="key:621127777:228284040"/>
+<dialog npcId="1879532786" npcName="Golwen" text="key:621127777:228284040"/>
 <questComplete progressOverride="key:621127777:225071143" showBillboardText="false" achievableId="1879531159"/>
 </objective>
 <objective index="2" text="key:621127777:216727833">
@@ -602808,10 +602808,10 @@
 <rewards/>
 </quest>
 <quest id="1879531140" name="Golwen, Chapter 7" rawName="key:621127787:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127787:24695155">
-<bestower text="key:621127787:228284035"/>
+<bestower npcId="1879532786" npcName="Golwen" text="key:621127787:228284035"/>
 <objectives>
 <objective index="1" text="key:621127787:216727828">
-<dialog text="key:621127787:228284040"/>
+<dialog npcId="1879532786" npcName="Golwen" text="key:621127787:228284040"/>
 <questComplete progressOverride="key:621127787:225071143" showBillboardText="false" achievableId="1879531144"/>
 </objective>
 <objective index="2" text="key:621127787:216727833">
@@ -602831,10 +602831,10 @@
 </rewards>
 </quest>
 <quest id="1879531141" name="Haldo Rushbank, Chapter 6" rawName="key:621127763:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127763:24695155">
-<bestower text="key:621127763:228284035"/>
+<bestower npcId="1879532784" npcName="Haldo Rushbank" text="key:621127763:228284035"/>
 <objectives>
 <objective index="1" text="key:621127763:216727828">
-<dialog text="key:621127763:228284041"/>
+<dialog npcId="1879532784" npcName="Haldo Rushbank" text="key:621127763:228284041"/>
 <questComplete progressOverride="key:621127763:225071143" showBillboardText="false" achievableId="1879531139"/>
 </objective>
 <objective index="2" text="key:621127763:216727832">
@@ -602854,10 +602854,10 @@
 </rewards>
 </quest>
 <quest id="1879531142" name="Golwen, Chapter 10" rawName="key:621127786:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127786:51875090">
-<bestower text="key:621127786:228284035"/>
+<bestower npcId="1879532786" npcName="Golwen" text="key:621127786:228284035"/>
 <objectives>
 <objective index="1" text="key:621127786:216727828">
-<dialog text="key:621127786:228284040"/>
+<dialog npcId="1879532786" npcName="Golwen" text="key:621127786:228284040"/>
 <questComplete progressOverride="key:621127786:225071143" showBillboardText="false" achievableId="1879531157"/>
 </objective>
 <objective index="2" text="key:621127786:216727833">
@@ -602879,11 +602879,11 @@
 </rewards>
 </quest>
 <quest id="1879531143" name="Golwen, Chapter 1" rawName="key:621127781:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879534173" description="key:621127781:51875090">
-<bestower text="key:621127781:228284035"/>
+<bestower npcId="1879532786" npcName="Golwen" text="key:621127781:228284035"/>
 <objectives>
 <objective index="1" text="key:621127781:216727828">
-<dialog text="key:621127781:228284037"/>
-<npcTalk progressOverride="key:621127781:225071142" showBillboardText="false"/>
+<dialog npcId="1879532786" npcName="Golwen" text="key:621127781:228284037"/>
+<npcTalk progressOverride="key:621127781:225071142" showBillboardText="false" npcId="1879532786" npcName="Golwen"/>
 </objective>
 </objectives>
 <rewards>
@@ -602977,10 +602977,10 @@
 <rewards/>
 </quest>
 <quest id="1879531145" name="Golwen, Chapter 6" rawName="key:621127761:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127761:51875090">
-<bestower text="key:621127761:228284035"/>
+<bestower npcId="1879532786" npcName="Golwen" text="key:621127761:228284035"/>
 <objectives>
 <objective index="1" text="key:621127761:216727828">
-<dialog text="key:621127761:228284041"/>
+<dialog npcId="1879532786" npcName="Golwen" text="key:621127761:228284041"/>
 <questComplete progressOverride="key:621127761:225071143" showBillboardText="false" achievableId="1879531152"/>
 </objective>
 <objective index="2" text="key:621127761:216727832">
@@ -603000,10 +603000,10 @@
 </rewards>
 </quest>
 <quest id="1879531146" name="Haldo Rushbank, Chapter 7" rawName="key:621127783:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127783:24695156">
-<bestower text="key:621127783:228284035"/>
+<bestower npcId="1879532784" npcName="Haldo Rushbank" text="key:621127783:228284035"/>
 <objectives>
 <objective index="1" text="key:621127783:216727828">
-<dialog text="key:621127783:228284040"/>
+<dialog npcId="1879532784" npcName="Haldo Rushbank" text="key:621127783:228284040"/>
 <questComplete progressOverride="key:621127783:225071143" showBillboardText="false" achievableId="1879531134"/>
 </objective>
 <objective index="2" text="key:621127783:216727833">
@@ -603264,10 +603264,10 @@
 <rewards/>
 </quest>
 <quest id="1879531150" name="Haldo Rushbank, Chapter 2" rawName="key:621127784:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127784:24695155">
-<bestower text="key:621127784:228284035"/>
+<bestower npcId="1879532784" npcName="Haldo Rushbank" text="key:621127784:228284035"/>
 <objectives>
 <objective index="1" text="key:621127784:216727828">
-<dialog text="key:621127784:228284040"/>
+<dialog npcId="1879532784" npcName="Haldo Rushbank" text="key:621127784:228284040"/>
 <questComplete progressOverride="key:621127784:225071143" showBillboardText="false" achievableId="1879531148"/>
 </objective>
 <objective index="2" text="key:621127784:216727833">
@@ -603287,10 +603287,10 @@
 </rewards>
 </quest>
 <quest id="1879531151" name="Haldo Rushbank, Chapter 10" rawName="key:621127780:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127780:51875090">
-<bestower text="key:621127780:228284035"/>
+<bestower npcId="1879532784" npcName="Haldo Rushbank" text="key:621127780:228284035"/>
 <objectives>
 <objective index="1" text="key:621127780:216727828">
-<dialog text="key:621127780:228284041"/>
+<dialog npcId="1879532784" npcName="Haldo Rushbank" text="key:621127780:228284041"/>
 <questComplete progressOverride="key:621127780:225071143" showBillboardText="false" achievableId="1879531167"/>
 </objective>
 <objective index="2" text="key:621127780:246419840">
@@ -603442,11 +603442,11 @@
 <rewards/>
 </quest>
 <quest id="1879531154" name="Haldo Rushbank, Chapter 1" rawName="key:621127768:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879534172" description="key:621127768:51875090">
-<bestower text="key:621127768:228284035"/>
+<bestower npcId="1879532784" npcName="Haldo Rushbank" text="key:621127768:228284035"/>
 <objectives>
 <objective index="1" text="key:621127768:216727828">
-<dialog text="key:621127768:228284037"/>
-<npcTalk progressOverride="key:621127768:225071142" showBillboardText="false"/>
+<dialog npcId="1879532784" npcName="Haldo Rushbank" text="key:621127768:228284037"/>
+<npcTalk progressOverride="key:621127768:225071142" showBillboardText="false" npcId="1879532784" npcName="Haldo Rushbank"/>
 </objective>
 </objectives>
 <rewards>
@@ -603457,10 +603457,10 @@
 </rewards>
 </quest>
 <quest id="1879531155" name="Golwen, Chapter 9" rawName="key:621127779:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127779:24695154">
-<bestower text="key:621127779:228284035"/>
+<bestower npcId="1879532786" npcName="Golwen" text="key:621127779:228284035"/>
 <objectives>
 <objective index="1" text="key:621127779:216727828">
-<dialog text="key:621127779:228284040"/>
+<dialog npcId="1879532786" npcName="Golwen" text="key:621127779:228284040"/>
 <questComplete progressOverride="key:621127779:225071143" showBillboardText="false" achievableId="1879531153"/>
 </objective>
 <objective index="2" text="key:621127779:216727833">
@@ -603604,10 +603604,10 @@
 <rewards/>
 </quest>
 <quest id="1879531158" name="Haldo Rushbank, Chapter 8" rawName="key:621127757:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127757:51875090">
-<bestower text="key:621127757:228284035"/>
+<bestower npcId="1879532784" npcName="Haldo Rushbank" text="key:621127757:228284035"/>
 <objectives>
 <objective index="1" text="key:621127757:216727828">
-<dialog text="key:621127757:228284040"/>
+<dialog npcId="1879532784" npcName="Haldo Rushbank" text="key:621127757:228284040"/>
 <questComplete progressOverride="key:621127757:225071143" showBillboardText="false" achievableId="1879531133"/>
 </objective>
 <objective index="2" text="key:621127757:216727833">
@@ -603705,10 +603705,10 @@
 <rewards/>
 </quest>
 <quest id="1879531160" name="Haldo Rushbank, Chapter 3" rawName="key:621127758:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127758:51875090">
-<bestower text="key:621127758:228284035"/>
+<bestower npcId="1879532784" npcName="Haldo Rushbank" text="key:621127758:228284035"/>
 <objectives>
 <objective index="1" text="key:621127758:216727828">
-<dialog text="key:621127758:228284040"/>
+<dialog npcId="1879532784" npcName="Haldo Rushbank" text="key:621127758:228284040"/>
 <questComplete progressOverride="key:621127758:225071143" showBillboardText="false" achievableId="1879531165"/>
 </objective>
 <objective index="2" text="key:621127758:216727833">
@@ -603818,10 +603818,10 @@
 <rewards/>
 </quest>
 <quest id="1879531162" name="Golwen, Chapter 3" rawName="key:621127769:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127769:51875090">
-<bestower text="key:621127769:228284035"/>
+<bestower npcId="1879532786" npcName="Golwen" text="key:621127769:228284035"/>
 <objectives>
 <objective index="1" text="key:621127769:216727828">
-<dialog text="key:621127769:228284041"/>
+<dialog npcId="1879532786" npcName="Golwen" text="key:621127769:228284041"/>
 <questComplete progressOverride="key:621127769:225071143" showBillboardText="false" achievableId="1879531156"/>
 </objective>
 <objective index="2" text="key:621127769:216727832">
@@ -603895,10 +603895,10 @@
 <rewards/>
 </quest>
 <quest id="1879531164" name="Golwen, Chapter 8" rawName="key:621127793:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127793:51875090">
-<bestower text="key:621127793:228284035"/>
+<bestower npcId="1879532786" npcName="Golwen" text="key:621127793:228284035"/>
 <objectives>
 <objective index="1" text="key:621127793:216727828">
-<dialog text="key:621127793:228284041"/>
+<dialog npcId="1879532786" npcName="Golwen" text="key:621127793:228284041"/>
 <questComplete progressOverride="key:621127793:225071143" showBillboardText="false" achievableId="1879531147"/>
 </objective>
 <objective index="2" text="key:621127793:246419840">
@@ -604008,10 +604008,10 @@
 <rewards/>
 </quest>
 <quest id="1879531166" name="Haldo Rushbank, Chapter 9" rawName="key:621127773:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127773:51875090">
-<bestower text="key:621127773:228284035"/>
+<bestower npcId="1879532784" npcName="Haldo Rushbank" text="key:621127773:228284035"/>
 <objectives>
 <objective index="1" text="key:621127773:216727828">
-<dialog text="key:621127773:228284040"/>
+<dialog npcId="1879532784" npcName="Haldo Rushbank" text="key:621127773:228284040"/>
 <questComplete progressOverride="key:621127773:225071143" showBillboardText="false" achievableId="1879531169"/>
 </objective>
 <objective index="2" text="key:621127773:216727833">
@@ -604089,10 +604089,10 @@
 <rewards/>
 </quest>
 <quest id="1879531168" name="Haldo Rushbank, Chapter 4" rawName="key:621127776:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127776:24695157">
-<bestower text="key:621127776:228284035"/>
+<bestower npcId="1879532784" npcName="Haldo Rushbank" text="key:621127776:228284035"/>
 <objectives>
 <objective index="1" text="key:621127776:216727828">
-<dialog text="key:621127776:228284040"/>
+<dialog npcId="1879532784" npcName="Haldo Rushbank" text="key:621127776:228284040"/>
 <questComplete progressOverride="key:621127776:225071143" showBillboardText="false" achievableId="1879531163"/>
 </objective>
 <objective index="2" text="key:621127776:216727833">
@@ -604183,10 +604183,10 @@
 <rewards/>
 </quest>
 <quest id="1879531170" name="Golwen, Chapter 2" rawName="key:621127785:126754721" category="491" level="-1" shareable="false" minLevel="20" webStoreItemID="1879530340" description="key:621127785:51875090">
-<bestower text="key:621127785:228284035"/>
+<bestower npcId="1879532786" npcName="Golwen" text="key:621127785:228284035"/>
 <objectives>
 <objective index="1" text="key:621127785:216727828">
-<dialog text="key:621127785:228284040"/>
+<dialog npcId="1879532786" npcName="Golwen" text="key:621127785:228284040"/>
 <questComplete progressOverride="key:621127785:225071143" showBillboardText="false" achievableId="1879531137"/>
 </objective>
 <objective index="2" text="key:621127785:216727833">

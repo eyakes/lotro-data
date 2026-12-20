@@ -16215,6 +16215,7 @@
 <label key="1879525991" value="Quartiermeister"/>
 <label key="1879525998" value="Quartiermeister"/>
 <label key="1879526013" value="Quartiermeister"/>
+<label key="1879526255" value="Stôr-weni-Kûl"/>
 <label key="1879526286" value="Löwe"/>
 <label key="1879526287" value="Löwenwelpe"/>
 <label key="1879526288" value="Löwenwelpe"/>
@@ -16485,6 +16486,7 @@
 <label key="1879530479" value="Harthalín"/>
 <label key="1879530480" value="Glánnothrim-Kriegerin"/>
 <label key="1879530481" value="Glorfindel"/>
+<label key="1879530689" value="Marina"/>
 <label key="1879530723" value="Kopfgelder"/>
 <label key="1879530757" value="Rezept"/>
 <label key="1879530764" value="Snítha Krafthau"/>
@@ -16693,6 +16695,10 @@
 <label key="1879532746" value="Geschenkgeberin"/>
 <label key="1879532747" value="Geschenkgeber"/>
 <label key="1879532748" value="Geschenkgeber"/>
+<label key="1879532783" value="Brútha die Eigensinnige"/>
+<label key="1879532784" value="Haldo Rauschebach"/>
+<label key="1879532785" value="Emmathron"/>
+<label key="1879532786" value="Golwen"/>
 <label key="1879532792" value="Haldo Rauschebach"/>
 <label key="1879532793" value="Golwen"/>
 <label key="1879532794" value="Emmathron"/>
@@ -20924,6 +20930,7 @@
 <label key="key:621123249:229802005" value="Duellant"/>
 <label key="key:621123253:229802005" value="Shantyrufer"/>
 <label key="key:621123261:229802005" value="Wanderer"/>
+<label key="key:621123461:229802005" value="Bergarbeiterlehrling"/>
 <label key="key:621123699:229802005" value="Waldläufer der Grauen Schar"/>
 <label key="key:621123864:229802005" value="Mithril-Händler"/>
 <label key="key:621123872:229802005" value="Aussehen-Tauschhändlerin"/>
@@ -20959,6 +20966,7 @@
 <label key="key:621127136:229802005" value="Herold von Gil-galad"/>
 <label key="key:621127139:229802005" value="König von Gondor"/>
 <label key="key:621127140:229802005" value="Hochkönig"/>
+<label key="key:621127339:229802005" value="Seemannslehrling"/>
 <label key="key:621127506:229802005" value="Hauptmann"/>
 <label key="key:621127521:229802005" value="Hauptmann"/>
 <label key="key:621127816:229802005" value="Jadugoi"/>

@@ -16215,6 +16215,7 @@
 <label key="1879525991" value="军需官"/>
 <label key="1879525998" value="军需官"/>
 <label key="1879526013" value="军需官"/>
+<label key="1879526255" value="格林巴尔"/>
 <label key="1879526286" value="狮子"/>
 <label key="1879526287" value="狮崽"/>
 <label key="1879526288" value="狮崽"/>
@@ -16485,6 +16486,7 @@
 <label key="1879530479" value="哈尔莎琳"/>
 <label key="1879530480" value="格兰诺斯林战士"/>
 <label key="1879530481" value="格洛芬德尔"/>
+<label key="1879530689" value="玛丽娜"/>
 <label key="1879530723" value="悬赏"/>
 <label key="1879530757" value="配方"/>
 <label key="1879530764" value="斯妮莎·砾凿"/>
@@ -16693,6 +16695,10 @@
 <label key="1879532746" value="礼物制作师"/>
 <label key="1879532747" value="礼物制作师"/>
 <label key="1879532748" value="礼物制作师"/>
+<label key="1879532783" value="任性的布鲁萨"/>
+<label key="1879532784" value="哈尔多·拉什班克"/>
+<label key="1879532785" value="埃玛斯隆"/>
+<label key="1879532786" value="戈尔温"/>
 <label key="1879532792" value="哈尔多·拉什班克"/>
 <label key="1879532793" value="戈尔温"/>
 <label key="1879532794" value="埃玛斯隆"/>
@@ -20924,6 +20930,7 @@
 <label key="key:621123249:229802005" value="决斗者"/>
 <label key="key:621123253:229802005" value="号子手"/>
 <label key="key:621123261:229802005" value="流浪者"/>
+<label key="key:621123461:229802005" value="矿工学徒"/>
 <label key="key:621123699:229802005" value="灰衣劲旅游侠"/>
 <label key="key:621123864:229802005" value="秘银商贩"/>
 <label key="key:621123872:229802005" value="外观商人"/>
@@ -20959,6 +20966,7 @@
 <label key="key:621127136:229802005" value="吉尔加拉德的传令官"/>
 <label key="key:621127139:229802005" value="刚铎之王"/>
 <label key="key:621127140:229802005" value="至高王"/>
+<label key="key:621127339:229802005" value="见习水手"/>
 <label key="key:621127506:229802005" value="队长"/>
 <label key="key:621127521:229802005" value="队长"/>
 <label key="key:621127816:229802005" value="贾杜戈伊"/>

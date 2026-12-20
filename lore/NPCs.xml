@@ -16866,6 +16866,7 @@
 <NPC id="1879525991" name="Quartermaster" gender="MALE" title="key:621123261:229802005"/>
 <NPC id="1879525998" name="Quartermaster" gender="MALE" title="key:621123249:229802005"/>
 <NPC id="1879526013" name="Quartermaster" gender="MALE" title="key:621123253:229802005"/>
+<NPC id="1879526255" name="Grimbal" gender="MALE" title="key:621123461:229802005"/>
 <NPC id="1879526286" name="Lion"/>
 <NPC id="1879526287" name="Lion Cub"/>
 <NPC id="1879526288" name="Lion Cub"/>
@@ -17136,6 +17137,7 @@
 <NPC id="1879530479" name="Harthalín" gender="FEMALE"/>
 <NPC id="1879530480" name="Glánnothrim Warrior" gender="FEMALE"/>
 <NPC id="1879530481" name="Glorfindel" gender="MALE"/>
+<NPC id="1879530689" name="Marina" gender="FEMALE" title="key:621127339:229802005"/>
 <NPC id="1879530723" name="Bounties"/>
 <NPC id="1879530757" name="Recipe"/>
 <NPC id="1879530764" name="Snítha Grit-hew" gender="FEMALE"/>
@@ -17344,6 +17346,10 @@
 <NPC id="1879532746" name="Gift Maker" gender="FEMALE"/>
 <NPC id="1879532747" name="Gift Maker" gender="MALE"/>
 <NPC id="1879532748" name="Gift Maker" gender="MALE"/>
+<NPC id="1879532783" name="Brútha the Wayward" gender="FEMALE"/>
+<NPC id="1879532784" name="Haldo Rushbank" gender="MALE"/>
+<NPC id="1879532785" name="Emmathron" gender="MALE"/>
+<NPC id="1879532786" name="Golwen" gender="FEMALE"/>
 <NPC id="1879532792" name="Haldo Rushbank" gender="MALE"/>
 <NPC id="1879532793" name="Golwen" gender="FEMALE"/>
 <NPC id="1879532794" name="Emmathron" gender="MALE"/>
